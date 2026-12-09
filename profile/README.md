@@ -30,6 +30,7 @@
 | [Python SDK](https://github.com/koreaaitel/sdk-python) | 한국AI통신 Voice API 공식 Python 라이브러리 |
 | [Node.js SDK](https://github.com/koreaaitel/sdk-node) | 한국AI통신 Voice API 공식 Node.js·TypeScript 라이브러리 |
 | [CLI](https://github.com/koreaaitel/cli) | 터미널에서 한국AI통신 계정의 전화와 문자를 다루는 CLI |
+| [MCP 서버](https://github.com/koreaaitel/mcp) | Claude·Copilot·Cursor 같은 AI 에이전트에 연결하는 호스팅 MCP 서버(`com.koreaaitel/kat`) |
 | [개발자 문서](https://github.com/koreaaitel/docs) | 가이드와 OpenAPI 기반 API Reference의 공개 소스 |
 | [Mobile Gateway](https://github.com/koreaaitel/mobile-gateway) | 휴대폰 셀룰러 회선을 한국AI통신 SIP로 연결하는 Linux 게이트웨이 |
 | [Design System](https://github.com/koreaaitel/design-system) | 한국AI통신 제품에서 사용하는 React 디자인 시스템 |
